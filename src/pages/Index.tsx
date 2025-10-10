@@ -187,7 +187,7 @@ const Index = () => {
     }
   ];
 
-  const whatsappLink = "https://wa.me/1234567890?text=Hi%20I%20want%20to%20discuss%20a%20project";
+  const whatsappLink = "https://wa.me/6351565043?text=Hi%20I%20want%20to%20discuss%20a%20project";
 
   return (
     <>
